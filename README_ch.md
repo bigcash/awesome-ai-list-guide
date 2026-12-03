@@ -496,6 +496,8 @@
 
 [awesome-robotics](https://github.com/kiloreux/awesome-robotics) :  非常棒的机器人资源列表
 
+[awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) :  具身智能资源列表，收录机器人学习相关的模型、仿真工具、数据集和评测基准
+
 [TopDeepLearning](https://github.com/aymericdamien/TopDeepLearning) :  深度学习相关的热门github项目列表
 
 [awesome-ai-residency](https://github.com/dangkhoasdc/awesome-ai-residency) :  AI实习计划列表清单
