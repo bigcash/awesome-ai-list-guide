@@ -499,6 +499,8 @@ The guide of awesome list  about **AI**  ( a.k.a., **artificial intelligence**, 
 
 [awesome-robotics](https://github.com/kiloreux/awesome-robotics) :  A list of awesome Robotics resources 
 
+[awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) :  Curated embodied AI resources covering robot-learning models, simulation tools, datasets and benchmarks
+
 [TopDeepLearning](https://github.com/aymericdamien/TopDeepLearning) :  A list of popular github projects related to deep learning 
 
 [awesome-ai-residency](https://github.com/dangkhoasdc/awesome-ai-residency) :  List of AI Residency Programs 
